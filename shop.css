@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(26, 48, 26);
+
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 20px;
+    gap: 10px;
+    ;
+}
+
+.container .big {
+    padding: 20px;
+    width: 400px;
+    height: 450px;
+    background-color: white;
+
+}
+
+.container .big img {
+    width: 400px;
+    height: 300px;
+    border-radius: 1px;
+    position: relative;
+    bottom: 20px;
+    right: 3.4vh;
+}
+
+.big h3 {
+    font-family: "Outfit", sans-serif;
+    color: rgb(26, 48, 26);
+    font-weight: bolder;
+    font-size: 20px;
+    position: relative;
+    bottom: 20px;
+}
+
+.big p {
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    position: relative;
+    bottom: 20px;
+    color: rgb(69, 88, 69);
+}
+
+.big span {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(67, 90, 33);
+    font-size: 30px;
+    position: relative;
+    bottom: 10px;
+}
+
+.big bold {
+    text-decoration: line-through;
+    font-size: smaller;
+    position: relative;
+    bottom: 25px;
+
+}
+
+.big button {
+    padding: 10px;
+    width: 40vh;
+    position: relative;
+    left: 10vh;
+    bottom: 10px;
+    border: none;
+    background-color: rgb(105, 120, 82);
+    color: white;
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+}
+.big button:hover{
+    cursor: wait;
+    background-color: transparent;
+    color:  rgb(105, 120, 82);
+}
+
+.container .small {
+    padding: 20px;
+    margin-bottom: 15px;
+    width: 400px;
+    height: 450px;
+    background-color: white;
+}
+
+.container .small img {
+    width: 400px;
+    height: 300px;
+    border-radius: 1px;
+    position: relative;
+    bottom: 20px;
+    right: 3.4vh;
+}
+
+.small h3 {
+    font-family: "Outfit", sans-serif;
+    color: rgb(26, 48, 26);
+    font-weight: bolder;
+    font-size: 20px;
+    position: relative;
+    bottom: 20px;
+
+}
+
+.small p {
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    position: relative;
+    bottom: 20px;
+    color: rgb(69, 88, 69);
+}
+
+.small span {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(67, 90, 33);
+    font-size: 30px;
+    position: relative;
+    bottom: 10px;
+}
+
+.small bold {
+    text-decoration: line-through;
+    font-size: smaller;
+    position: relative;
+    bottom: 25px;
+
+}
+
+.small button {
+    padding: 10px;
+    width: 40vh;
+    position: relative;
+    left: 10vh;
+    bottom: 10px;
+    border: none;
+    background-color: rgb(105, 120, 82);
+    color: white;
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+}
+.small button:hover{
+    cursor: wait;
+    background-color: transparent;
+    color:  rgb(105, 120, 82);
+}
+
+.container .dim {
+    padding: 20px;
+    width: 400px;
+    height: 450px;
+    background-color: white;
+
+}
+
+.container .dim img {
+    width: 400px;
+    height: 300px;
+    border-radius: 1px;
+    position: relative;
+    bottom: 20px;
+    right: 3.4vh;
+}
+
+.dim h3 {
+    font-family: "Outfit", sans-serif;
+    color: rgb(26, 48, 26);
+    font-weight: bolder;
+    font-size: 20px;
+    position: relative;
+    bottom: 20px;
+
+}
+
+.dim p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    font-style: italic;
+    position: relative;
+    bottom: 20px;
+    color: rgb(69, 88, 69);
+}
+.dim span {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgb(67, 90, 33);
+    font-size: 30px;
+    position: relative;
+    bottom: 10px;
+}
+
+.dim bold {
+    text-decoration: line-through;
+    font-size: smaller;
+    position: relative;
+    bottom: 25px;
+
+}
+
+.dim button {
+    padding: 10px;
+    width: 40vh;
+    position: relative;
+    left: 10vh;
+    bottom: 10px;
+    border: none;
+    background-color: rgb(105, 120, 82);
+    color: white;
+    font-family: "Outfit", sans-serif;
+    font-size: 18px;
+}
+.dim button:hover{
+    cursor: wait;
+    background-color: transparent;
+    color:  rgb(105, 120, 82);
+}
